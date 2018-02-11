@@ -35,6 +35,7 @@
    <li>Vladi</li>
    <li>Zanskar</li>
    <li>zsu_karap</li>
+   <li>Trubius</li>
 </ul>
 
 
